@@ -4,7 +4,7 @@ description: "Write, translate, and revise natural, context-appropriate Japanese
 license: MIT
 compatibility: "GitHub Copilot Agent Skills. The optional read-only checker requires Python 3.10 or later and no third-party packages."
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   author: shinyay
 ---
 

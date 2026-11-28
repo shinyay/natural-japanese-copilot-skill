@@ -7,8 +7,8 @@
 
 ## version
 
-- skill version: `0.1.0`
-- Git tag: `v0.1.0`
+- skill version: `0.2.0`
+- Git tag: `v0.2.0`
 - repository: `shinyay/natural-japanese-copilot-skill`
 - license: MIT
 - copyright: Copyright (c) 2026 shinyay
@@ -39,7 +39,7 @@ python -m unittest discover -s tests -v
 ```
 
 このコマンドをPython 3.10、3.13、3.14で実行します。
-v0.1.0の基準は、3つのversionで63件すべて成功です。件数が変わった場合は、
+v0.2.0の基準は、3つのversionで63件すべて成功です。件数が変わった場合は、
 追加・削除の理由と新しい結果をCHANGELOGと評価文書へ反映します。
 
 checkerの成功例、失敗例、複数surfaceも確認します。
@@ -84,7 +84,7 @@ ZIPはこのプロジェクト固有の便宜的な成果物であり、Agent Sk
 推奨file名:
 
 ```text
-natural-japanese-copilot-v0.1.0.zip
+natural-japanese-copilot-v0.2.0.zip
 ```
 
 展開後は次の構成にします。
@@ -112,7 +112,7 @@ mainのCIが成功した後、annotated tagをpushし、次でGitHub Releaseを
 作成します。
 
 ```console
-gh skill publish . --tag v0.1.0
+gh skill publish . --tag v0.2.0
 ```
 
 Releaseが公開されると`.github/workflows/release.yml`が発火します。
@@ -135,7 +135,7 @@ uploadします。Release workflowが成功し、両assetが表示されるま�
 推奨install command:
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope user
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope user
 ```
 
 ## 公開後のsmoke check
@@ -147,9 +147,10 @@ gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot
 5. 条件、否定、確度、数値、帰属が保持されるか確認する。
 6. checkerの成功例と失敗例の終了コードを確認する。
 
-publicなmainから個人用へ導入した公開名`natural-japanese-copilot`を、
-新しいCopilot App sessionで読み込めることを確認済みです。
-tag公開後は、同じ手順を`v0.1.0`へ固定して再確認します。
+v0.1.0では、publicなmainから個人用へ導入した公開名
+`natural-japanese-copilot`を、新しいCopilot App sessionで
+読み込めることを確認しました。
+tag公開後は、同じ手順を`v0.2.0`へ固定して再確認します。
 pickerがあるclientでは公開名の表示も確認し、結果にはclientとversionを
 添えます。すべてのclientで同じUIになることはrelease条件にしません。
 

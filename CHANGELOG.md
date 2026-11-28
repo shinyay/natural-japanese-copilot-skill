@@ -4,7 +4,7 @@
 
 This file records notable changes in published versions.
 
-## [Unreleased]
+## [0.2.0] - 2026-11-28
 
 ### 日本語
 

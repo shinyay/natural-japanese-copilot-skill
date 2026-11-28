@@ -376,7 +376,7 @@ class ContractTests(unittest.TestCase):
             },
             set(result),
         )
-        self.assertEqual(VERSION, "0.1.0")
+        self.assertEqual(VERSION, "0.2.0")
         self.assertEqual(result["tool_version"], VERSION)
         self.assertEqual(result["surface_count"], len(result["coverage"]))
         self.assertEqual(result["contract_error_count"], 1)

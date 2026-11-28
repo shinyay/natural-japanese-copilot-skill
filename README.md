@@ -10,7 +10,7 @@
 実行時のskill instructionsは、細かな日本語の判断を扱うため日本語で
 書かれています。公開ドキュメントは日本語と英語で提供します。
 
-**Version:** v0.1.0<br>
+**Version:** v0.2.0<br>
 **License:** MIT
 
 ## Quick start
@@ -18,7 +18,7 @@
 `gh skill` はGitHub CLI 2.90以降で利用できるPublic Preview機能です。
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope user
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope user
 ```
 
 この推奨コマンドはpersonal scopeへ導入します。プロジェクト単位で
@@ -58,6 +58,15 @@ URL、機械可読なキーは勝手に変更しません。
 - 読みやすさより先に、事実、条件、否定、確度、数値、帰属を守る
 - 一律の言い換えではなく、読者、用途、文書形式に合わせて判断する
 - 意味の確認と文体の確認を分ける
+
+### v0.2.0で確認済みの範囲
+
+- Python 3.10、3.13、3.14で63件のunit testsがすべて成功
+- 28件のsemantic review casesを用意（v0.1.0の24件に、外来語の表記に
+  関する4件を追加）
+
+Copilot Appでの読み込みと8件の固定例は、v0.2.0では再確認していません。
+v0.1.0で確認した結果は次のとおりです。
 
 ### v0.1.0で確認済みの範囲
 

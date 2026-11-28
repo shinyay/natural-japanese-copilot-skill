@@ -32,7 +32,7 @@ class RepositoryConfigurationTests(unittest.TestCase):
             "python -m unittest discover -s tests -v",
             "python scripts/validate_repository.py",
             "examples/translation.md",
-            "python scripts/build_release.py --version 0.1.0",
+            "python scripts/build_release.py --version 0.2.0",
             "--verify-only",
         ):
             self.assertIn(command, workflow)

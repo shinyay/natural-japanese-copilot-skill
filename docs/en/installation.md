@@ -18,12 +18,12 @@ gh --version
 gh skill --help
 ```
 
-## Recommended: install v0.1.0 at personal scope
+## Recommended: install v0.2.0 at personal scope
 
 Use the following command to make the skill available across projects:
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope user
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope user
 ```
 
 The destination is:
@@ -34,7 +34,7 @@ The destination is:
 
 This destination was observed with GitHub CLI 2.98.0 and an isolated home
 directory.
-The `@v0.1.0` suffix selects the reviewed release instead of future changes
+The `@v0.2.0` suffix selects the reviewed release instead of future changes
 to the default branch.
 
 ## Project scope
@@ -43,7 +43,7 @@ To pin the version or behavior for one project, run this command in that
 project's directory:
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope project
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope project
 ```
 
 The destination is:

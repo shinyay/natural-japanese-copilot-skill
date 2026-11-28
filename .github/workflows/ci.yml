@@ -51,6 +51,6 @@ jobs:
           --contract examples/contract.json
           --format json
       - name: Build deterministic release
-        run: python scripts/build_release.py --version 0.1.0
+        run: python scripts/build_release.py --version 0.2.0
       - name: Verify release archive
-        run: python scripts/build_release.py --version 0.1.0 --verify-only
+        run: python scripts/build_release.py --version 0.2.0 --verify-only

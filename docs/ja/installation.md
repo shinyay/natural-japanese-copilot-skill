@@ -18,12 +18,12 @@ gh --version
 gh skill --help
 ```
 
-## 推奨: personal scopeへv0.1.0を導入する
+## 推奨: personal scopeへv0.2.0を導入する
 
 複数のプロジェクトで使う場合は、次のコマンドを実行します。
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope user
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope user
 ```
 
 配置先:
@@ -33,7 +33,7 @@ gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot
 ```
 
 この配置先は、GitHub CLI 2.98.0と隔離したHOMEで確認しています。
-`@v0.1.0` を付けることで、既定branchの今後の変更ではなく、確認した
+`@v0.2.0` を付けることで、既定branchの今後の変更ではなく、確認した
 releaseを利用できます。
 
 ## project scope
@@ -42,7 +42,7 @@ releaseを利用できます。
 ディレクトリで実行します。
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope project
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope project
 ```
 
 配置先:

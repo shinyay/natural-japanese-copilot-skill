@@ -12,7 +12,7 @@ The runtime skill instructions are written in Japanese so they can express
 fine-grained Japanese writing decisions. The public documentation is available
 in both Japanese and English.
 
-**Version:** v0.1.0<br>
+**Version:** v0.2.0<br>
 **License:** MIT
 
 ## Quick start
@@ -20,7 +20,7 @@ in both Japanese and English.
 `gh skill` is a Public Preview feature available in GitHub CLI 2.90 or later.
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope user
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope user
 ```
 
 This recommended command installs at personal scope. Use `--scope project`
@@ -62,6 +62,15 @@ commands, URLs, or machine-readable keys.
 - Make decisions for the reader, purpose, and artifact instead of applying
   one rewrite rule everywhere
 - Review meaning and style as separate concerns
+
+### Scope observed for v0.2.0
+
+- All 63 unit tests passed on Python 3.10, 3.13, and 3.14
+- 28 semantic review cases are included: the 24 cases from v0.1.0 and four
+  cases on loanword notation
+
+Copilot App loading and the eight fixed examples have not been rechecked for
+v0.2.0. The results observed for v0.1.0 follow.
 
 ### Scope observed for v0.1.0
 

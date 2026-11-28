@@ -7,8 +7,8 @@ and documentation aligned.
 
 ## Version
 
-- Skill version: `0.1.0`
-- Git tag: `v0.1.0`
+- Skill version: `0.2.0`
+- Git tag: `v0.2.0`
 - Repository: `shinyay/natural-japanese-copilot-skill`
 - License: MIT
 - Copyright: Copyright (c) 2026 shinyay
@@ -39,7 +39,7 @@ python -m unittest discover -s tests -v
 ```
 
 Run this command with Python 3.10, 3.13, and 3.14.
-The v0.1.0 baseline is all 63 tests passing on all three versions. If the
+The v0.2.0 baseline is all 63 tests passing on all three versions. If the
 count changes, record why and update the result in the changelog and
 evaluation document.
 
@@ -89,7 +89,7 @@ Agent Skills package.
 Recommended file name:
 
 ```text
-natural-japanese-copilot-v0.1.0.zip
+natural-japanese-copilot-v0.2.0.zip
 ```
 
 Extracted structure:
@@ -117,7 +117,7 @@ After the main-branch CI succeeds, push the annotated tag and create the
 GitHub Release with:
 
 ```console
-gh skill publish . --tag v0.1.0
+gh skill publish . --tag v0.2.0
 ```
 
 Publishing the Release triggers `.github/workflows/release.yml`. The workflow
@@ -142,7 +142,7 @@ Include:
 Recommended command:
 
 ```powershell
-gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.1.0 --agent github-copilot --scope user
+gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot@v0.2.0 --agent github-copilot --scope user
 ```
 
 ## Post-release smoke check
@@ -155,10 +155,10 @@ gh skill install shinyay/natural-japanese-copilot-skill natural-japanese-copilot
    attribution.
 6. Check the passing and failing checker exit codes.
 
-`natural-japanese-copilot`, installed at personal scope from public main, has
-loaded successfully in a new Copilot App session. After publishing the tag,
-repeat the check pinned to `v0.1.0`. Where a client has a picker, check the
-public name there and record the client and version. The same UI is not a
+For v0.1.0, `natural-japanese-copilot`, installed at personal scope from public
+main, loaded successfully in a new Copilot App session. After publishing the
+tag, repeat the check pinned to `v0.2.0`. Where a client has a picker, check
+the public name there and record the client and version. The same UI is not a
 release requirement across all clients.
 
 ## Final checklist

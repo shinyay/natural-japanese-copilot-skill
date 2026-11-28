@@ -18,7 +18,7 @@ body:
     attributes:
       label: Version / バージョン
       description: 使用したskillのversionまたはtag / Skill version or tag used
-      placeholder: v0.1.0
+      placeholder: v0.2.0
     validations:
       required: true
 

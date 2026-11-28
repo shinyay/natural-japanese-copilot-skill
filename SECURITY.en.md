@@ -6,6 +6,7 @@
 
 | Version | Status |
 | --- | --- |
+| 0.2.x | Supported |
 | 0.1.x | Supported |
 | 0.0.x and earlier | Not supported |
 
