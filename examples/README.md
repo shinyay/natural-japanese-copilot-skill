@@ -16,7 +16,7 @@
 | `contract.json` | 単一の`body` surface向けliteral contract |
 | `surfaces.json` | slideのtitle、body、noteを分けた入力 |
 | `surfaces-contract.json` | 各slide surfaceに対応するcontract |
-| `copilot-instructions.md` | repository instructionsへ組み込める利用例 |
+| `copilot-instructions.md` | repositoryや個人用のinstructionsへ組み込める利用例 |
 
 これらは挙動を確認する小さな例であり、benchmarkや統計的評価では
 ありません。
@@ -90,7 +90,9 @@ English prompt:
 ## repository instructionsの例
 
 `copilot-instructions.md` は、同じ方針をrepository instructionsへ
-組み込む場合の短い例です。利用する前に内容を確認し、既存のinstructions
+組み込む場合の短い例です。個人用のinstructions
+（`~/.copilot/copilot-instructions.md`）にも使えます。
+利用する前に内容を確認し、既存のinstructions
 と競合しない範囲を選んでください。このfileを配置しただけでskillの
 導入や選択が行われるわけではありません。
 

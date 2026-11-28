@@ -16,7 +16,7 @@ no external communication or input-file modification.
 | `contract.json` | Literal contract for one `body` surface |
 | `surfaces.json` | Separate title, body, and note surfaces for a slide |
 | `surfaces-contract.json` | Contract tied to each slide surface |
-| `copilot-instructions.md` | Example text that can be incorporated into repository instructions |
+| `copilot-instructions.md` | Example text that can be incorporated into repository or personal instructions |
 
 These are small behavioral examples, not a benchmark or statistical
 evaluation.
@@ -91,9 +91,10 @@ command.
 ## Repository-instructions example
 
 `copilot-instructions.md` is a short example for incorporating the same policy
-into repository instructions. Review it and select only the parts that do not
-conflict with existing instructions. Placing that file alone does not install
-or select the skill.
+into repository instructions. You can also use it in personal instructions
+(`~/.copilot/copilot-instructions.md`). Review it and select only the parts
+that do not conflict with existing instructions. Placing that file alone does
+not install or select the skill.
 
 See [Checker](../docs/en/checker.md) and
 [Evaluation](../docs/en/evaluation.md).

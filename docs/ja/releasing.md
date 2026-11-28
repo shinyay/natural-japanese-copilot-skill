@@ -108,12 +108,28 @@ release notesには、ZIPが標準packageではないこと、推奨installが
 
 ## Releaseとasset upload
 
-mainのCIが成功した後、annotated tagをpushし、次でGitHub Releaseを
-作成します。
+mainのCIが成功した後、次の順で公開します。
+
+1. `gh skill publish . --dry-run`を実行し、警告が出ないことを確認する。
+2. annotated tagを作成してpushする。
+3. `gh release create --verify-tag`で、push済みのtagからGitHub Releaseを
+   公開する。
+4. Release workflowがZIPと`SHA256SUMS`を添付するのを待つ。
 
 ```console
-gh skill publish . --tag v0.2.0
+gh skill publish . --dry-run
+git tag -a v0.2.0 -m "natural-japanese-copilot v0.2.0"
+git push origin v0.2.0
+gh release create v0.2.0 --verify-tag --title "natural-japanese-copilot v0.2.0" --notes-file <notes-file>
 ```
+
+`<notes-file>`には、下の「release notesに含める内容」に沿って書いたfileを
+指定します。
+
+`gh skill publish --tag`は、指定したtagがすでにあるとエラーで止まるため
+（GitHub CLI 2.103.3で確認）、annotated tagを先にpushするこの手順では
+使いません。`v*`のtagはrulesetで移動も削除もできないため、作り直すには
+ownerがrulesetを一時的に無効にする必要があります。
 
 Releaseが公開されると`.github/workflows/release.yml`が発火します。
 workflowは公開tagをcheckoutし、validator、全tests、release build、

@@ -4,6 +4,25 @@
 
 This file records notable changes in published versions.
 
+## [Unreleased]
+
+### 日本語
+
+- 公開手順（`docs/ja/releasing.md`、`docs/en/releasing.md`）を、
+  dry-run、annotated tagのpush、`gh release create --verify-tag`の順に修正
+- `examples/copilot-instructions.md`に、短い返答での使い方、確度、
+  文体の指示を追加し、個人用のinstructionsにも使えることを
+  examples READMEに追記
+
+### English
+
+- Corrected the release steps in `docs/en/releasing.md` and
+  `docs/ja/releasing.md`: dry run, push the annotated tag, then
+  `gh release create --verify-tag`
+- Added guidance on brief chat replies, certainty, and writing style to
+  `examples/copilot-instructions.md`, and noted in the examples README files
+  that it also works in personal instructions
+
 ## [0.2.0] - 2026-11-28
 
 ### 日本語

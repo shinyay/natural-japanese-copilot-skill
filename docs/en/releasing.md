@@ -113,12 +113,28 @@ Release notes must say that the ZIP is not a standard package and that
 
 ## Release and asset upload
 
-After the main-branch CI succeeds, push the annotated tag and create the
-GitHub Release with:
+After the main-branch CI succeeds, publish in this order:
+
+1. Run `gh skill publish . --dry-run` and confirm that it reports no warnings.
+2. Create the annotated tag and push it.
+3. Publish the GitHub Release from the pushed tag with
+   `gh release create --verify-tag`.
+4. Wait for the Release workflow to attach the ZIP and `SHA256SUMS`.
 
 ```console
-gh skill publish . --tag v0.2.0
+gh skill publish . --dry-run
+git tag -a v0.2.0 -m "natural-japanese-copilot v0.2.0"
+git push origin v0.2.0
+gh release create v0.2.0 --verify-tag --title "natural-japanese-copilot v0.2.0" --notes-file <notes-file>
 ```
+
+For `<notes-file>`, use a file written according to the Release notes section
+below.
+
+Because the annotated tag is pushed first, do not use `gh skill publish --tag`:
+it stops with an error when the tag already exists (confirmed with GitHub CLI
+2.103.3). A ruleset prevents `v*` tags from being moved or deleted, so
+recreating a tag requires the owner to disable that ruleset temporarily.
 
 Publishing the Release triggers `.github/workflows/release.yml`. The workflow
 checks out the published tag, runs the validator and full test suite, builds
