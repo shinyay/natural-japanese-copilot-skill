@@ -8,7 +8,7 @@ For a brief chat reply, use its core rules without running scripts or creating f
 
 Write for the reader and the situation, not as a literal rendering of English
 syntax. Preserve facts, numbers, units, negation, conditions, uncertainty,
-attribution, terminology, identifiers, and required document structure.
+attribution, terminology, identifiers, quotations, and required document structure.
 Do not invent details, experiences, emotions, conclusions, or commitments to
 make the writing sound human. Do not turn a possibility into a promise.
 
